@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f7f7f2">
+    <meta name="description" content="Explore clear, evidence-backed insights from fictional stay reviews with StayScope.">
+    <title>StayScope — review insights for your next stay</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/styles.css">
+    <script src="/app.js" defer></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#top" aria-label="StayScope home"><span class="brand-mark" aria-hidden="true">S</span> stayscope</a>
+      <nav aria-label="Main navigation"><a href="#explore">Explore stays</a><a href="#about">How it works</a></nav>
+      <a class="github-link" href="#about">Project notes <span aria-hidden="true">↓</span></a>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="sparkle">✳</span> LESS SCROLLING, MORE CERTAINTY</div>
+          <h1>Find the details<br>that <em>feel like you.</em></h1>
+          <p class="hero-text">Search real-feeling guest feedback, surface the patterns, and keep the original voices close.</p>
+          <a class="text-link" href="#explore">Explore the sample stays <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="hero-art" aria-label="Illustration of a quiet hillside stay">
+          <div class="sun"></div><div class="hill hill-back"></div><div class="hill hill-front"></div>
+          <div class="house"><div class="roof"></div><div class="house-body"><div class="window"></div><div class="door"></div></div></div>
+          <span class="art-caption">A slower kind of weekend</span>
+          <span class="art-stamp">CURATED<br>FOR YOU</span>
+        </div>
+      </section>
+
+      <section class="explore" id="explore">
+        <div class="section-heading">
+          <div><div class="eyebrow">THE REVIEW EDIT</div><h2>Good stays, seen clearly.</h2></div>
+          <div class="demo-note"><span class="demo-dot"></span> Fictional sample listings &amp; reviews</div>
+        </div>
+
+        <div class="search-bar">
+          <label class="search-field"><span class="search-icon" aria-hidden="true">⌕</span><span class="field-copy"><span>What matters to you?</span><input id="search-input" type="search" placeholder="Try ‘quiet at night’ or ‘good for remote work’" autocomplete="off"></span></label>
+          <button id="search-button" class="search-button" type="button">Find a fit <span aria-hidden="true">→</span></button>
+        </div>
+        <div class="chips" aria-label="Popular review searches">
+          <button class="chip active" data-query="">All stays</button>
+          <button class="chip" data-query="quiet">Quiet nights</button>
+          <button class="chip" data-query="work">Work-friendly</button>
+          <button class="chip" data-query="walkable">Walkable</button>
+          <button class="chip" data-query="family">Family-ready</button>
+        </div>
+
+        <div class="results-layout">
+          <aside class="listing-list" aria-label="Sample stays" id="listing-list"></aside>
+          <section class="insight-panel" aria-live="polite" aria-label="Selected stay review insights" id="detail-panel"></section>
+        </div>
+      </section>
+
+      <section class="about" id="about">
+        <div class="about-mark" aria-hidden="true">✳</div>
+        <div><div class="eyebrow">A MORE THOUGHTFUL WAY TO SEARCH</div><h2>AI can find a pattern.<br><em>You decide what matters.</em></h2></div>
+        <p>StayScope keeps review quotes beside every takeaway. Insights are a starting point for your own judgment, never a promise about a stay.</p>
+      </section>
+    </main>
+    <footer><a class="brand" href="#top"><span class="brand-mark" aria-hidden="true">S</span> stayscope</a><span>Independent portfolio demo · No booking or host affiliation</span><a href="#about">Project notes ↑</a></footer>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>
